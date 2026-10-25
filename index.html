@@ -63,17 +63,17 @@
 <body>
 
     <!-- Header -->
-    <header>
+    <header data-tack-section="Navigatie">
         <div class="container navbar">
-            <a href="#home" class="logo">
-                <img src="assets/logo-Icon.svg" alt="Tack-IT Logo">
+            <a href="#home" class="logo" data-tack-label="Logo Link">
+                <img src="assets/logo-Icon.svg" alt="Tack-IT Logo" data-tack-label="Logo">
             </a>
             <ul class="nav-links">
-                <li><a href="#services">Diensten</a></li>
-                <li><a href="#about">Over ons</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><a href="#regions">Regio</a></li>
-                <li><a href="test-pagina.html">Test Pagina</a></li>
+                <li><a href="#services" data-tack-label="Nav: Diensten">Diensten</a></li>
+                <li><a href="#about" data-tack-label="Nav: Over ons">Over ons</a></li>
+                <li><a href="#contact" data-tack-label="Nav: Contact">Contact</a></li>
+                <li><a href="#regions" data-tack-label="Nav: Regio">Regio</a></li>
+                <li><a href="test-pagina.html" data-tack-label="Nav: Test Pagina">Test Pagina</a></li>
             </ul>
             <div class="hamburger">
                 <span class="bar"></span>
@@ -84,24 +84,24 @@
     </header>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
+    <section id="home" class="hero" data-tack-section="Hero">
         <canvas id="hero-canvas"></canvas>
         <div class="container hero-content">
-            <img src="assets/logo-full.svg" alt="Tack-IT - Webdesign en IT Support in Zele" class="hero-logo">
-            <h1>Webdesign en IT Support voor ondernemers in en rond Zele</h1>
-            <p>Geen verkooppraat. Gewoon degelijke websites en IT-oplossingen die werken.</p>
-            <a href="#contact" class="btn">Neem contact op</a>
+            <img src="assets/logo-full.svg" alt="Tack-IT - Webdesign en IT Support in Zele" class="hero-logo" data-tack-label="Hero Logo">
+            <h1 data-tack-label="Hero Titel">Webdesign en IT Support voor ondernemers in en rond Zele</h1>
+            <p data-tack-label="Hero Subtitel">Geen verkooppraat. Gewoon degelijke websites en IT-oplossingen die werken.</p>
+            <a href="#contact" class="btn" data-tack-label="Hero Knop">Neem contact op</a>
         </div>
     </section>
 
     <!-- Services Section -->
-    <section id="services" class="section services">
+    <section id="services" class="section services" data-tack-section="Diensten" data-tack-repeatable="Dienst">
         <div class="container">
-            <h2>Onze diensten</h2>
+            <h2 data-tack-label="Sectie Titel">Onze diensten</h2>
             <div class="services-grid">
                 <!-- Service 1: IT Problemen -->
-                <div class="card" id="it-support-zele">
-                    <div class="icon-box">
+                <div class="card" id="it-support-zele" data-tack-repeat-item="true">
+                    <div class="icon-box" data-tack-ignore="true">
                         <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
@@ -109,14 +109,14 @@
                             <line x1="12" y1="17" x2="12" y2="21"></line>
                         </svg>
                     </div>
-                    <h3>IT-support in Zele</h3>
-                    <p>Heeft u computerproblemen of netwerkstoringen? Wij lossen al uw hardware- en softwareproblemen
+                    <h3 data-tack-label="Dienst 1 Titel">IT-support in Zele</h3>
+                    <p data-tack-label="Dienst 1 Beschrijving">Heeft u computerproblemen of netwerkstoringen? Wij lossen al uw hardware- en softwareproblemen
                         vakkundig op.</p>
                 </div>
 
                 <!-- Service 2: Websites -->
-                <div class="card" id="webdesign-zele">
-                    <div class="icon-box">
+                <div class="card" id="webdesign-zele" data-tack-repeat-item="true">
+                    <div class="icon-box" data-tack-ignore="true">
                         <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <circle cx="12" cy="12" r="10"></circle>
@@ -126,36 +126,36 @@
                             </path>
                         </svg>
                     </div>
-                    <h3>Website laten maken in Zele</h3>
-                    <p>Moderne, responsieve websites op maat gemaakt. Wij zorgen voor een professionele online
+                    <h3 data-tack-label="Dienst 2 Titel">Website laten maken in Zele</h3>
+                    <p data-tack-label="Dienst 2 Beschrijving">Moderne, responsieve websites op maat gemaakt. Wij zorgen voor een professionele online
                         aanwezigheid die indruk maakt.</p>
                 </div>
 
                 <!-- Service 3: SEO -->
-                <div class="card" id="seo-zele">
-                    <div class="icon-box">
+                <div class="card" id="seo-zele" data-tack-repeat-item="true">
+                    <div class="icon-box" data-tack-ignore="true">
                         <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
                             <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
                         </svg>
                     </div>
-                    <h3>SEO-optimalisatie regio Dendermonde</h3>
-                    <p>Beter gevonden worden online? Wij optimaliseren uw website voor zoekmachines zodat klanten u
+                    <h3 data-tack-label="Dienst 3 Titel">SEO-optimalisatie regio Dendermonde</h3>
+                    <p data-tack-label="Dienst 3 Beschrijving">Beter gevonden worden online? Wij optimaliseren uw website voor zoekmachines zodat klanten u
                         weten te vinden.</p>
                 </div>
 
                 <!-- Service 4: Apps -->
-                <div class="card" id="applicatieontwikkeling">
-                    <div class="icon-box">
+                <div class="card" id="applicatieontwikkeling" data-tack-repeat-item="true">
+                    <div class="icon-box" data-tack-ignore="true">
                         <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
                             <line x1="12" y1="18" x2="12.01" y2="18"></line>
                         </svg>
                     </div>
-                    <h3>Applicatieontwikkeling</h3>
-                    <p>Maatwerk software nodig? Van web apps tot mobiele apps, wij bouwen de digitale tools die
+                    <h3 data-tack-label="Dienst 4 Titel">Applicatieontwikkeling</h3>
+                    <p data-tack-label="Dienst 4 Beschrijving">Maatwerk software nodig? Van web apps tot mobiele apps, wij bouwen de digitale tools die
                         uw bedrijf nodig heeft.</p>
                 </div>
             </div>
@@ -163,114 +163,118 @@
     </section>
 
     <!-- About Section -->
-    <section id="about" class="section about-section">
+    <section id="about" class="section about-section" data-tack-section="Over ons">
         <div class="container">
             <div class="about-intro">
-                <h2>Waarom Tack-IT bestaat</h2>
-                <p class="lead-text">Stel je een wereld voor waarin technologie niet wordt verkocht, maar gebouwd. Niet
+                <h2 data-tack-label="Over Ons Titel">Waarom Tack-IT bestaat</h2>
+                <p class="lead-text" data-tack-label="Over Ons Intro">Stel je een wereld voor waarin technologie niet wordt verkocht, maar gebouwd. Niet
                     om zoveel mogelijk te verdienen, maar om zoveel mogelijk te helpen.</p>
-                <p>Tack-IT is ontstaan vanuit een eenvoudige overtuiging: <strong>De wereld heeft geen extra verkopers
+                <p data-tack-label="Over Ons Visie 1">Tack-IT is ontstaan vanuit een eenvoudige overtuiging: <strong>De wereld heeft geen extra verkopers
                         nodig, maar bouwers en helpers.</strong></p>
-                <p>Wij geloven niet in snelle deals, opgeblazen beloftes of oplossingen die vooral goed klinken in een
+                <p data-tack-label="Over Ons Visie 2">Wij geloven niet in snelle deals, opgeblazen beloftes of oplossingen die vooral goed klinken in een
                     offerte. Wij geloven in technologie die ontstaat uit betrokkenheid, verantwoordelijkheid en
                     vakmanschap.</p>
             </div>
 
-            <div class="about-highlight">
-                <h3>Built to make a difference</h3>
-                <p>"Built to make a difference" betekent voor ons dat wat we bouwen, een tastbaar verschil moet maken in
+            <div class="about-highlight" data-tack-section="Missie">
+                <h3 data-tack-label="Missie Titel">Built to make a difference</h3>
+                <p data-tack-label="Missie Beschrijving">"Built to make a difference" betekent voor ons dat wat we bouwen, een tastbaar verschil moet maken in
                     uw dagelijkse werking.</p>
                 <div class="highlight-grid">
-                    <div class="highlight-item">Tijdwinst door slimme automatisering</div>
-                    <div class="highlight-item">Efficiënte applicaties zonder frustratie</div>
-                    <div class="highlight-item">Duurzame oplossingen voor de lange termijn</div>
+                    <div class="highlight-item" data-tack-label="Highlight 1">Tijdwinst door automatisering</div>
+                    <div class="highlight-item" data-tack-label="Highlight 2">Efficiënte applicaties zonder frustratie</div>
+                    <div class="highlight-item" data-tack-label="Highlight 3">Duurzame oplossingen voor de lange termijn</div>
                 </div>
-                <p class="small-text">Betrouwbaarheid is de basis van elke goede samenwerking.</p>
-                <h3 class="values-title">Onze kernwaarden</h3>
-                <div class="values-grid">
-                    <div class="value-card">
-                        <div class="value-icon">🧱</div>
-                        <h4>Bouwen met resultaat</h4>
-                        <p>Wij starten elk project met een duidelijke focus op de oplossing. Als een technologie geen
-                            echte meerwaarde biedt voor uw specifieke situatie, dan zijn we daar eerlijk in.</p>
-                    </div>
-                    <div class="value-card">
-                        <div class="value-icon">🤝</div>
-                        <h4>Persoonlijk advies</h4>
-                        <p>Samenwerken betekent voor ons: meedenken en adviseren vanuit expertise. We vertalen complexe
-                            techniek naar heldere taal, zodat u precies weet waar u aan toe bent.</p>
-                    </div>
-                    <div class="value-card">
-                        <div class="value-icon">🔐</div>
-                        <h4>Betrouwbaarheid voorop</h4>
-                        <p>Wat wij bouwen heeft impact op uw processen en gegevens. Stabiliteit, beveiliging en privacy
-                            zijn daarom altijd onze hoogste prioriteit.</p>
-                    </div>
-                    <div class="value-card">
-                        <div class="value-icon">🌱</div>
-                        <h4>Duurzame groei</h4>
-                        <p>Wij bouwen voor de toekomst. Onze oplossingen zijn schaalbaar en onderhoudbaar, zodat uw
-                            investering ook op lange termijn rendabel blijft.</p>
+                <p class="small-text" data-tack-label="Missie Subtekst">Betrouwbaarheid is de basis van elke goede samenwerking.</p>
+                
+                <div data-tack-section="Kernwaarden">
+                    <h3 class="values-title" data-tack-label="Sectie Titel">Onze kernwaarden</h3>
+                    <div class="values-grid">
+                        <div class="value-card">
+                            <div class="value-icon" data-tack-label="Waarde 1 Icoon">🧱</div>
+                            <h4 data-tack-label="Waarde 1 Titel">Bouwen met resultaat</h4>
+                            <p data-tack-label="Waarde 1 Beschrijving">Wij starten elk project met een duidelijke focus op de oplossing. Als een technologie geen
+                                echte meerwaarde biedt voor uw specifieke situatie, dan zijn we daar eerlijk in.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon" data-tack-label="Waarde 2 Icoon">🤝</div>
+                            <h4 data-tack-label="Waarde 2 Titel">Persoonlijk advies</h4>
+                            <p data-tack-label="Waarde 2 Beschrijving">Samenwerken betekent voor ons: meedenken en adviseren vanuit expertise. We vertalen complexe
+                                techniek naar heldere taal, zodat u precies weet waar u aan toe bent.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon" data-tack-label="Waarde 3 Icoon">🔐</div>
+                            <h4 data-tack-label="Waarde 3 Titel">Betrouwbaarheid voorop</h4>
+                            <p data-tack-label="Waarde 3 Beschrijving">Wat wij bouwen heeft impact op uw processen en gegevens. Stabiliteit, beveiliging en privacy
+                                zijn daarom altijd onze hoogste prioriteit.</p>
+                        </div>
+                        <div class="value-card">
+                            <div class="value-icon" data-tack-label="Waarde 4 Icoon">🌱</div>
+                            <h4 data-tack-label="Waarde 4 Titel">Duurzame groei</h4>
+                            <p data-tack-label="Waarde 4 Beschrijving">Wij bouwen voor de toekomst. Onze oplossingen zijn schaalbaar en onderhoudbaar, zodat uw
+                                investering ook op lange termijn rendabel blijft.</p>
+                        </div>
                     </div>
                 </div>
 
-                <div class="about-conclusion-grid">
+                <div class="about-conclusion-grid" data-tack-section="Doelgroep & Belofte">
                     <div class="audience">
-                        <h3>Voor wie wij bouwen:</h3>
+                        <h3 data-tack-label="Doelgroep Titel">Voor wie wij bouwen:</h3>
                         <ul>
-                            <li>Bedrijven die focussen op kwaliteit en lange termijn,</li>
-                            <li>Ondernemers die een technische partner zoeken, geen leverancier,</li>
-                            <li>Iedereen die technologie wil die écht voor hen werkt.</li>
+                            <li data-tack-label="Doelgroep Punt 1">Bedrijven die focussen op kwaliteit en lange termijn,</li>
+                            <li data-tack-label="Doelgroep Punt 2">Ondernemers die een technische partner zoeken, geen leverancier,</li>
+                            <li data-tack-label="Doelgroep Punt 3">Iedereen die technologie wil die écht voor hen werkt.</li>
                         </ul>
-                        <p><strong>De juiste oplossing voor de juiste match.</strong></p>
+                        <p data-tack-label="Doelgroep Conclusie"><strong>De juiste oplossing voor de juiste match.</strong></p>
                     </div>
                     <div class="conclusion">
-                        <h3>Onze belofte</h3>
-                        <p>Tack-IT staat voor vakmanschap met zorg en aandacht. We stellen onszelf bij elk project de
+                        <h3 data-tack-label="Belofte Titel">Onze belofte</h3>
+                        <p data-tack-label="Belofte Tekst 1">Tack-IT staat voor vakmanschap met zorg en aandacht. We stellen onszelf bij elk project de
                             vraag:</p>
-                        <p class="final-question">Levert dit écht waarde?</p>
-                        <p>Als het antwoord 'ja' is, dan maken we er een succes van. Zo bouwen we aan technologie die
+                        <p class="final-question" data-tack-label="Belofte Vraag">Levert dit écht waarde?</p>
+                        <p data-tack-label="Belofte Tekst 2">Als het antwoord 'ja' is, dan maken we er een succes van. Zo bouwen we aan technologie die
                             ertoe doet.</p>
                     </div>
                 </div>
             </div>
+        </div>
     </section>
 
     <!-- Regions Section -->
-    <section id="regions" class="regions">
+    <section id="regions" class="regions" data-tack-section="Regio's">
         <div class="container">
-            <h2>Actief in uw regio</h2>
+            <h2 data-tack-label="Sectie Titel">Actief in uw regio</h2>
             <div class="tag-container">
-                <span class="tag">Zele</span>
-                <span class="tag">Dendermonde</span>
-                <span class="tag">Berlare</span>
-                <span class="tag">Lokeren</span>
-                <span class="tag">Hamme</span>
-                <span class="tag">Wetteren</span>
-                <span class="tag">Sint-Niklaas</span>
-                <span class="tag">Aalst</span>
+                <span class="tag" data-tack-label="Regio 1">Zele</span>
+                <span class="tag" data-tack-label="Regio 2">Dendermonde</span>
+                <span class="tag" data-tack-label="Regio 3">Berlare</span>
+                <span class="tag" data-tack-label="Regio 4">Lokeren</span>
+                <span class="tag" data-tack-label="Regio 5">Hamme</span>
+                <span class="tag" data-tack-label="Regio 6">Wetteren</span>
+                <span class="tag" data-tack-label="Regio 7">Sint-Niklaas</span>
+                <span class="tag" data-tack-label="Regio 8">Aalst</span>
             </div>
-            <p class="regions-subtext">en omliggende gemeentes</p>
+            <p class="regions-subtext" data-tack-label="Regio Subtekst">en omliggende gemeentes</p>
         </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section contact">
+    <section id="contact" class="section contact" data-tack-section="Contact">
         <div class="container">
-            <h2>Start uw project</h2>
+            <h2 data-tack-label="Sectie Titel">Start uw project</h2>
             <div class="contact-container">
                 <div class="contact-info">
-                    <p>Klaar om uw digitale ambities waar te maken? Neem vandaag nog contact op voor een vrijblijvend
+                    <p data-tack-label="Contact Tekst">Klaar om uw digitale ambities waar te maken? Neem vandaag nog contact op voor een vrijblijvend
                         gesprek.</p>
 
                     <div>
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-tack-ignore="true">
                             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
                             </path>
                             <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
-                        <span>contact@tackit.be</span>
+                        <span data-tack-label="E-mailadres">contact@tackit.be</span>
                     </div>
                 </div>
 
@@ -287,7 +291,7 @@
                             <textarea name="message" placeholder="Waarmee kunnen we u helpen?" required></textarea>
                         </div>
                         <button type="submit" class="btn"
-                            style="background: white; color: var(--accent-color);">Verstuur bericht</button>
+                            style="background: white; color: var(--accent-color);" data-tack-label="Verzendknop">Verstuur bericht</button>
                     </form>
                 </div>
             </div>
@@ -295,10 +299,10 @@
     </section>
 
     <!-- Footer -->
-    <footer>
+    <footer data-tack-section="Footer">
         <div class="container">
-            <p class="vat-info">BTW BE0730.901.037</p>
-            <p>&copy; 2026 Tack-IT. Alle rechten voorbehouden.</p>
+            <p class="vat-info" data-tack-label="BTW Nummer">BTW BE0730.901.037</p>
+            <p data-tack-label="Copyright">&copy; 2026 Tack-IT. Alle rechten voorbehouden.</p>
         </div>
     </footer>
 
